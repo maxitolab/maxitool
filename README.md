@@ -17,7 +17,7 @@ Open **PowerShell** or **Terminal** as Administrator and run:
 Abre **PowerShell** o **Terminal** como Administrador y ejecuta:
 
 ```powershell
-irm https://github.com/maxitolab/maxitool/releases/latest/download/maxitool.ps1 | iex
+irm https://raw.githubusercontent.com/maxitolab/maxitool/main/maxitool.ps1 | iex
 ```
 
 ### How to open an admin terminal / Cómo abrir una terminal de administrador
