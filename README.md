@@ -1,7 +1,7 @@
 # maxitool (BETA)
 
 > [!WARNING]
-> **MaxiTool is in BETA.** Create a restore point before applying tweaks and report any problem in [Issues](https://github.com/maxitolab/maxitool/issues).<br>
+> **MaxiTool is in BETA.** Report any problem or a suggested improvement to MaxiTool 🙌 [Issues](https://github.com/maxitolab/maxitool/issues).<br>
 **MaxiTool está en BETA.** Avisanos de cualquier error que tengas o mejora que creas que necesite MaxiTool 🐱‍🚀
 
 Free and open-source Windows utility: install apps, apply performance and privacy tweaks, and access handy shortcuts, all in one place.
