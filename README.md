@@ -30,8 +30,7 @@ irm https://raw.githubusercontent.com/maxitolab/maxitool/main/maxitool.ps1 | iex
 
 ## 🛡️ Windows Defender flags it as a virus? / ¿Windows Defender lo marca como virus?
 
-<img width="570" alt="Windows Defender: Trojan:Win32/Commando.B!ml (false positive / falso positivo)" src="https://github.com/user-attachments/assets/70c9fc52-0ac5-4691-8275-027bb27abf75" />
-
+<img width="380" alt="Windows Defender: Trojan:Win32/Commando.B!ml (false positive / falso positivo)" src="https://github.com/user-attachments/assets/41dd04da-cd36-4b0d-97e6-d91a653b9a71" />
 
 Windows Defender may show **`Trojan:Win32/Commando.B!ml`** when you run MaxiTool. **It is a false positive.**  
 Windows Defender puede mostrar **`Trojan:Win32/Commando.B!ml`** al ejecutar MaxiTool. **Es un falso positivo.**
