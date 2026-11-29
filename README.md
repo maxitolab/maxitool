@@ -46,3 +46,16 @@ Windows Defender puede mostrar **`Trojan:Win32/Commando.B!ml`** al ejecutar Maxi
 
 If you trust it: **Windows Security → Virus & threat protection → Protection history**, select the detection and choose **Allow on device**. If you have doubts, wait until Microsoft removes it or ask in [Issues](https://github.com/maxitolab/maxitool/issues).  
 Si confías: **Seguridad de Windows → Protección contra virus y amenazas → Historial de protección**, elige el aviso y pulsa **Permitir en el dispositivo**. Si tienes dudas, espera a que Microsoft lo quite o pregunta en [Issues](https://github.com/maxitolab/maxitool/issues).
+
+
+## ⭐ Support MaxiTool / Apoya MaxiTool
+
+If MaxiTool helped you, please **give it a star ⭐** at the top of this page. It's free, takes one second and helps more people find the project.  
+Si MaxiTool te ha servido, **dale una estrella ⭐** arriba en esta página. Es gratis, tardas un segundo y ayuda a que más gente encuentre el proyecto.
+
+You can also help by sharing it, reporting bugs or suggesting improvements in [Issues](https://github.com/maxitolab/maxitool/issues).  
+También puedes ayudar compartiéndolo, avisando de errores o proponiendo mejoras en [Issues](https://github.com/maxitolab/maxitool/issues).
+
+### 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=maxitolab/maxitool&type=Date)](https://star-history.com/#maxitolab/maxitool&Date)
